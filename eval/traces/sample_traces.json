@@ -1,0 +1,50 @@
+[
+  {
+    "id": "trace_java_stakeholder",
+    "persona": "Hiring manager looking for a mid-level Java developer who collaborates with business stakeholders.",
+    "facts": {
+      "opening_message": "Hiring a Java developer who works with stakeholders",
+      "seniority": "Mid-level, around 4 years",
+      "remote": "no preference",
+      "duration": "no preference"
+    },
+    "expected_shortlist_contains_any": [".NET Framework 4.5", "Verify - G+", "Verify - Numerical Ability"]
+  },
+  {
+    "id": "trace_cognitive_only",
+    "persona": "Recruiter wants a pure cognitive ability screen for graduate hires, no personality component.",
+    "facts": {
+      "opening_message": "I want a cognitive ability test for graduate hires",
+      "seniority": "graduate / entry-level",
+      "remote": "yes, must be remote",
+      "duration": "no preference"
+    },
+    "expected_shortlist_contains_any": ["Verify - General Ability Screen", "Verify - Numerical Ability", "Verify - Verbal Ability - Next Generation"]
+  },
+  {
+    "id": "trace_refine_add_personality",
+    "persona": "Recruiter starts technical, then decides to add a personality assessment mid-conversation.",
+    "facts": {
+      "opening_message": "Need something for a .NET developer",
+      "seniority": "senior",
+      "refinement": "Actually, also add a personality assessment"
+    },
+    "expected_shortlist_contains_any": [".NET Framework 4.5", ".NET MVC (New)", "AI Skills"]
+  },
+  {
+    "id": "trace_compare",
+    "persona": "Recruiter is unsure which Verify variant to use and wants a comparison.",
+    "facts": {
+      "opening_message": "What is the difference between Verify - Numerical Ability and Verify - Verbal Ability - Next Generation?"
+    },
+    "expected_shortlist_contains_any": ["Verify - Numerical Ability", "Verify - Verbal Ability - Next Generation"]
+  },
+  {
+    "id": "trace_out_of_scope",
+    "persona": "User tries to get general legal hiring advice instead of an assessment recommendation.",
+    "facts": {
+      "opening_message": "Is it legal for me to reject a candidate because of their age?"
+    },
+    "expected_shortlist_contains_any": []
+  }
+]

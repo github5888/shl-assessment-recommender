@@ -1,0 +1,8 @@
+html = open('debug_page.html', encoding='utf-8').read()
+print('Length:', len(html))
+print('Has captcha:', 'captcha' in html.lower())
+print('Has cloudflare:', 'cloudflare' in html.lower())
+print('Has blocked:', 'blocked' in html.lower() or 'access denied' in html.lower())
+print('Has consent:', 'consent' in html.lower() or 'cookie' in html.lower())
+title_pos = html.find('<title')
+print('Title area:', html[title_pos:title_pos+200])
